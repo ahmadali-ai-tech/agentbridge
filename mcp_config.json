@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "continuity": {
+      "command": "python",
+      "args": [
+        "${PLUGIN_ROOT}/src/mcp_server.py",
+        "--data-dir",
+        "${PLUGIN_DATA}"
+      ],
+      "env": {
+        "PYTHONUNBUFFERED": "1",
+        "PYTHONUTF8": "1"
+      }
+    }
+  }
+}

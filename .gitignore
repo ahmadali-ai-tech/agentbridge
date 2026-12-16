@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.continuity/
+.venv/
+venv/
+dist/
+build/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.log
+*.pem
+*.key

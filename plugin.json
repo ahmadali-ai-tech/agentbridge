@@ -1,0 +1,12 @@
+{
+  "name": "agent-continuity",
+  "displayName": "AgentBridge",
+  "version": "2.2.0",
+  "description": "Persistent Context & Handoff for AI Coding Agents. Automatic activity & structure tracking, verified handoffs, and a live Project State Dashboard so Google Antigravity never loses context across agent transitions.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show the AgentBridge dashboard and current project progress",
+    "Generate a complete agent handoff document and checkpoint before I switch models",
+    "Resume development from the previous agent's latest handoff and next steps"
+  ]
+}

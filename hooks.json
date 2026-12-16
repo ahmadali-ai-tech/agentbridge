@@ -1,0 +1,37 @@
+{
+  "agent-continuity-tracker": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python src/hook_runner.py session_start",
+        "timeout": 15
+      }
+    ],
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python src/hook_runner.py pre_invocation",
+        "timeout": 10
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python src/hook_runner.py post_tool_use",
+            "timeout": 15
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python src/hook_runner.py stop",
+        "timeout": 15
+      }
+    ]
+  }
+}

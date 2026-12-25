@@ -1,8 +1,22 @@
 {
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "agent-continuity",
   "displayName": "AgentBridge",
   "version": "2.2.0",
   "description": "Persistent Context & Handoff for AI Coding Agents. Automatic activity & structure tracking, verified handoffs, and a live Project State Dashboard so Google Antigravity never loses context across agent transitions.",
+  "author": "Ahmad Ali",
+  "homepage": "https://github.com/ahmadali-ai-tech/agentbridge#readme",
+  "repository": "https://github.com/ahmadali-ai-tech/agentbridge",
+  "license": "Proprietary",
+  "keywords": [
+    "context",
+    "handoff",
+    "memory",
+    "continuity",
+    "dashboard",
+    "mcp",
+    "hooks"
+  ],
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Show the AgentBridge dashboard and current project progress",

@@ -237,6 +237,12 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and isolated test g
 
 ---
 
+## License
+
+AgentBridge is proprietary software. No license or right is granted to use, copy, modify, distribute, sublicense, or redistribute this software or its source code without prior written permission from the copyright holder.
+
+---
+
 ## Copyright
 
 Copyright (c) 2026 Ahmad Ali. All rights reserved.
